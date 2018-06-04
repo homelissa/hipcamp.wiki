@@ -34,5 +34,8 @@
 * `DELETE /api/bookings/:id` - remove a booking
 * `PATCH /api/bookings/:id` - update a booking
 
+### Reviews:
+* `POST /api/listings/:listing_id/reviews` - create a review for a listing
+* `DELETE /api/reviews/:id` - delete a review
 
 
