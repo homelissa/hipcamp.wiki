@@ -53,4 +53,13 @@
 | user_id  | integer  | not null  |
 | description  | text  | not null|
 
+**photos:**
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer | not null  |
+| user_id  | integer  | not null |
+| property_id  | integer  | not null  |
+| uploaded_date  | date  | not null|
+| description  | string  | not null|
 
