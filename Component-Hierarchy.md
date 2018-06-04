@@ -1,13 +1,26 @@
 Component Hierarchy
 
-**# App:**
+**App:**
 * Root
   * App
     * Global navigation
     * Main Page
     * Footer
 
-#Item Index:
+**Global Navigation:**
+* Components:
+  * Header Container
 
-#Item Show:
+
+**Session Form Modal:**
+* Components:
+  * SignInContainer
+  * SignOutContainer
+  * SessionForm
+
+**Listing Index:**
+* Components:
+  * ListingIndexContainer
+  * ListingIndex
+    * ListingIndexItem
 
