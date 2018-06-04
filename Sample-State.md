@@ -1,4 +1,6 @@
-`{
+
+```javascript
+{
   entities: {
     users: {
       1: {
@@ -73,4 +75,5 @@
       last_name "Ho",
     }
   }
-}`
+}
+```
