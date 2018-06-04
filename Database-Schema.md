@@ -44,5 +44,13 @@
 | review_id  | integer  | not null  |
 | photo_id  | integer  | not null  |
 
+**reviews:**
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer | not null  |
+| date  | date  | not null |
+| user_id  | integer  | not null  |
+| description  | text  | not null|
 
 
