@@ -1,6 +1,6 @@
 Component Hierarchy
 
-#App:
+**# App:**
 * Root
   * App
     * Global navigation
