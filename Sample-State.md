@@ -37,6 +37,24 @@
         photo_id: [1,2],
       }
     }
+    reviews: {
+      1: {
+        id: 1,
+        date: 5-15-2017,
+        user_id: 100,
+        description: "best campsite ever"
+      }
+    }
+
+    photos: {
+      1: {
+        id: 1,
+        user_id: 5,
+        property_id: 2,
+        uploaded_date: 5-27-2017,
+        description:"roasting marshmellows",
+      }
+    }
   }
 
   ui: {
