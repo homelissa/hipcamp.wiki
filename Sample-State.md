@@ -1,1 +1,58 @@
-Sample State
+`{
+  entities: {
+    users: {
+      1: {
+        id: 10,
+        emailAddress: 'email@gmail.com',
+        first_name: 'Melissa',
+        last_name: 'Ho'
+      }
+    }
+    bookings: {
+      1: {
+        id: 1,
+        checkIn: 6-02-2018,
+        checkOut: 6-20-2018,
+        propertyId: 5,
+        userId: 3,
+        pricePerDay: 40,
+        pricePerStay: 720,
+        isRefund: false,
+        cancelDate: 05-31-2018,
+        refundType: null,
+      }
+    }
+    property: {
+      1: {
+        id: 1,
+        name: AppAcademyCampsite,
+        description:"coding with smores",
+        user_id: 5
+        address:"825 Battery Street, San Francisco, CA",
+        status:"Booked",
+        activities: "Climbing, coding, cooking",
+        elevation: 50,
+        current_temperature: 90,
+        review_id: [],
+        photo_id: [1,2],
+      }
+    }
+  }
+
+  ui: {
+    
+  },
+
+  errors: {
+    login: ["Invalid login credentials"]
+  },
+
+  session: {
+    currentUser: {
+      id: 3,
+      email_address: "email@gmail.com",
+      first_name "Melissa",
+      last_name "Ho",
+    }
+  }
+}`
