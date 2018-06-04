@@ -1,1 +1,38 @@
-## Routes
+### Routes
+
+## FrontEnd:
+* `/` landing page
+* `/login`
+* `/signup`
+* `/listings` - view all listings
+* `/listings/:listingId` - show a listing
+* `/listings/new` - create a listing
+
+
+## HTML Routes:
+`GET /` StaticPagesController#root
+
+## API Endpoints:
+
+### Users:
+`POST /api/users` - sign up
+
+### Session:
+`POST /api/session` - login
+`DELETE /api/session` - logout 
+
+### Listings:
+`GET /api/listings` - returns relevant listings
+`GET /api/listings/:id` - returns a listing
+`DELETE /api/listings/:id` - delete a listing
+`PATCH /api/listings/:id` - update a listing
+
+### Bookings:
+`GET /api/bookings` - returns user's bookings
+`GET /api/bookings/:id` - returns a booking
+`POST /api/bookings/` - create a booking
+`DELETE /api/bookings/:id` - remove a booking
+`PATCH /api/bookings/:id` - update a booking
+
+
+
