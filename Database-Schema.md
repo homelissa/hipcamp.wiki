@@ -19,6 +19,15 @@ Database Schema
 
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| check_in  | date | not null  |
+| check_out  | date  | not null |
+| property_id  | integer  | not null  |
+| user_id  | integer  | not null|
+| price_per_day  | decimal  | not null  |
+| price_per_stay  | decimal  | not null  |
+| is_refund  | boolean | not null |
+| cancel_date  | date | not null  |
+| refund_type  | ?  | not null |
+| timestamps  | datetime  | not null  |
+
 
