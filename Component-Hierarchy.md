@@ -2,10 +2,10 @@ Component Hierarchy
 
 #App:
 * Root
-* * App
-* * * Global navigation
-* * * Main Page
-* * * Footer
+  * App
+    * Global navigation
+    * Main Page
+    * Footer
 
 #Item Index:
 
