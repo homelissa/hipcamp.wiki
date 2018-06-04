@@ -1,5 +1,3 @@
-Database Schema
-
 
 **users:**
 
@@ -29,5 +27,22 @@ Database Schema
 | cancel_date  | date | not null  |
 | refund_type  | ?  | not null |
 | timestamps  | datetime  | not null  |
+
+**property:**
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer | not null  |
+| name  | string  | not null |
+| description  | string  | not null  |
+| user_id  | integer  | not null|
+| address  | string  | not null  |
+| status  | string  | not null  |
+| activities | text | not null |
+| elevation  | float | not null  |
+| current_temperature  | float  | not null |
+| review_id  | integer  | not null  |
+| photo_id  | integer  | not null  |
+
 
 
