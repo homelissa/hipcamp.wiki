@@ -59,7 +59,7 @@
 
   ui: {
     
-  },
+  }
 
   errors: {
     login: ["Invalid login credentials"]
