@@ -89,7 +89,6 @@
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
-| user_id  | integer  | not null  |
 | date  | datetime  | not null |
 | description  | text  | not null|
 
@@ -115,7 +114,6 @@
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
-| user_id  | integer  | not null |
 | uploaded_date  | datetime  | not null|
 | description  | text  | not null|
 
