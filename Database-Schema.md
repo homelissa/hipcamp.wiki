@@ -20,8 +20,8 @@
 | id  | integer  | not null, primary key  |
 | user_id  | integer  | not null, indexed, foreign key|
 | listing_id  | integer  | not null, indexed, foreign key  |
-| check_in  | datetime | not null  |
-| check_out  | datetime  | not null |
+| check_in  | datetime | not null, indexed  |
+| check_out  | datetime  | not null, indexed |
 | price_per_day  | float  | not null  |
 | is_refund  | boolean | not null |
 | cancel_date  | date | not null  |
@@ -40,15 +40,31 @@
 | activities | text | not null |
 | elevation  | float | not null  |
 
+**listing_review:**
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key  |
+| listing_id  | integer  | not null, indexed|
+| review_id  | integer  | not null, indexed |
+
 
 **reviews:**
 
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
-| date  | date  | not null |
 | user_id  | integer  | not null  |
+| date  | date  | not null |
 | description  | text  | not null|
+
+**listing_photo:**
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key  |
+| listing_id  | integer  | not null, indexed|
+| photo_id  | integer  | not null, indexed |
 
 **photos:**
 
@@ -56,7 +72,6 @@
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
 | user_id  | integer  | not null |
-| property_id  | integer  | not null  |
 | uploaded_date  | date  | not null|
 | description  | text  | not null|
 
