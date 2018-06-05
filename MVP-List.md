@@ -16,7 +16,7 @@
 * User can see photos and reviews associated with the listing
 * User can directly book a listing
 
-### 5. Reviews (6/13/2018, 1.5 days).
+### 5. Reviews (6/13/2018, 1.5 days)
 * User can view reviews
 * Logged in user can add, edit, and deleted his own review.
 
