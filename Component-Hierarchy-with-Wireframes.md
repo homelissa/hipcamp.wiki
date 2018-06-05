@@ -32,6 +32,7 @@
        * `Listing Index Item`
   * Google Maps API
 
+[![Search_Result.png](https://s33.postimg.cc/9b4zk4xqn/Search_Result.png)](https://postimg.cc/image/3zq2zfbnv/)
 
 ## Listings:
 * Components:
@@ -40,6 +41,10 @@
   * `Reviews Container`
     * `Reviews Show`
 
+[![Listings.png](https://s33.postimg.cc/ytxbx7eqn/Listings.png)](https://postimg.cc/image/4p8vbu9nf/)
+
 ## Bookings:
 * Components:
   * functional calendar picker API component
+
+[![Bookings.png](https://s33.postimg.cc/adf62x173/Bookings.png)](https://postimg.cc/image/t5r16hxl7/)
