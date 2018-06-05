@@ -42,6 +42,14 @@
 | listing_id  | integer  | not null, indexed |
 
 
+**user_listing:**
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key  |
+| user_id  | integer  | not null, indexed|
+| booking_id  | integer  | not null, indexed |
+
 
 **listings:**
 
