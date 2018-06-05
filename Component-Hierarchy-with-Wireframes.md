@@ -19,6 +19,7 @@
 ## `Session Form Container`:
 * Components:
   * `SessionForm`
+  * `SessionLinks`
 
 [![Log_In.png](https://s33.postimg.cc/itdxbs0sf/Log_In.png)](https://postimg.cc/image/m08gvel8b/)
 
