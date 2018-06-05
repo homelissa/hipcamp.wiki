@@ -33,6 +33,16 @@
 | num_guest  | integer  | not null |
 | timestamps  | datetime  | not null  |
 
+**booking_listing:**
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key  |
+| booking_id  | integer  | not null, indexed|
+| listing_id  | integer  | not null, indexed |
+
+
+
 **listings:**
 
 | column name  | data type | details |
