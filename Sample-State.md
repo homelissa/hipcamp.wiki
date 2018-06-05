@@ -10,16 +10,36 @@
         last_name: 'Ho'
       }
     }
-    bookings: {
+    user_booking: {
       1: {
         id: 1,
         user_id: 10,
+        booking_id: 5,
+      }
+    }
+    bookings: {
+      1: {
+        id: 1,
         listing_id: 5,
         checkIn: 6-02-2018,
         checkOut: 6-20-2018,
         pricePerDay: 40,
         isRefund: false,
         cancelDate: 05-31-2018
+      }
+    }
+    booking_listing: {
+      1: {
+        id: 1,
+        booking_id: 10,
+        listing_id: 5,
+      }
+    }
+    user_listing: {
+      1: {
+        id: 1,
+        user_id: 10,
+        listing_id: 5,
       }
     }
     listing: {
@@ -43,6 +63,13 @@
         review_id: 5,
       }
     }
+    user_review: {
+      1: {
+        id: 1,
+        user_id: 10,
+        review_id: 5,
+      }
+    }
     reviews: {
       1: {
         id: 1,
@@ -58,7 +85,13 @@
         photo_id: 9
       }
     }
-
+    user_photos: {
+      1: {
+        id: 1,
+        user_id: 10,
+        photo_id: 5,
+      }
+    }
     photos: {
       1: {
         id: 1,
