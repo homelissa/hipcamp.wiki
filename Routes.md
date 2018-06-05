@@ -27,11 +27,10 @@
 * `POST /api/listings` - creates a listing
 * `DELETE /api/listings/:id` - remove a listing
 * `PATCH /api/listings/:id` - edit a listing
-
+* `POST /api/listings/:id/bookings` - create a booking
 ### Bookings:
 * `GET /api/bookings` - returns user's bookings
 * `GET /api/bookings/:id` - returns a booking
-* `POST /api/bookings/` - create a booking
 * `DELETE /api/bookings/:id` - remove a booking
 * `PATCH /api/bookings/:id` - update a booking
 
