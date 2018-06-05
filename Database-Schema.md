@@ -75,6 +75,15 @@
 | review_id  | integer  | not null, indexed |
 
 
+**user_reviews:**
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key  |
+| user_id  | integer  | not null, indexed|
+| review_id  | integer  | not null, indexed |
+
+
 **reviews:**
 
 | column name  | data type | details |
@@ -90,6 +99,15 @@
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
 | listing_id  | integer  | not null, indexed|
+| photo_id  | integer  | not null, indexed |
+
+
+**user_photos:**
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key  |
+| user_id  | integer  | not null, indexed|
 | photo_id  | integer  | not null, indexed |
 
 **photos:**
