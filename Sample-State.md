@@ -70,7 +70,8 @@
   }
 
   ui: {
-    
+    filters: {...},
+    modal: 
   }
 
   errors: {
