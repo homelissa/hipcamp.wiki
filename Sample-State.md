@@ -29,6 +29,9 @@
         name: AppAcademyCampsite,
         description:"coding with smores",
         address:"825 Battery Street, San Francisco, CA",
+        num_guest: 4,
+        lat: 37.7749,
+        lng: 122.4194
         activities: "Climbing, coding, cooking",
         elevation: 50
       }
