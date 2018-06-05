@@ -10,6 +10,13 @@
 | first_name  | string  | not null  |
 | last_name  | string  | not null  |
 
+**user_booking:**
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key  |
+| user_id  | integer  | not null, indexed|
+| booking_id  | integer  | not null, indexed |
 
 
 
@@ -18,7 +25,6 @@
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
-| user_id  | integer  | not null, indexed, foreign key|
 | listing_id  | integer  | not null, indexed, foreign key  |
 | check_in  | datetime | not null, indexed  |
 | check_out  | datetime  | not null, indexed |
