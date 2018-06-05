@@ -25,7 +25,6 @@
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
-| listing_id  | integer  | not null, indexed, foreign key  |
 | check_in  | datetime | not null, indexed  |
 | check_out  | datetime  | not null, indexed |
 | total_price  | float  | not null  |
@@ -48,7 +47,7 @@
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
 | user_id  | integer  | not null, indexed|
-| booking_id  | integer  | not null, indexed |
+| listing_id  | integer  | not null, indexed |
 
 
 **listings:**
@@ -56,7 +55,6 @@
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
-| user_id  | integer  | not null, indexed, foreign key|
 | name  | string  | not null |
 | description  | text  | not null  |
 | address  | string  | not null  |
