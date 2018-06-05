@@ -17,6 +17,7 @@
 
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key  |
 | check_in  | datetime | not null  |
 | check_out  | datetime  | not null |
 | property_id  | integer  | not null  |
@@ -31,7 +32,7 @@
 
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
-| id  | integer | not null  |
+| id  | integer  | not null, primary key  |
 | name  | string  | not null |
 | description  | string  | not null  |
 | user_id  | integer  | not null|
@@ -45,7 +46,7 @@
 
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
-| id  | integer | not null  |
+| id  | integer  | not null, primary key  |
 | date  | date  | not null |
 | user_id  | integer  | not null  |
 | description  | text  | not null|
@@ -54,7 +55,7 @@
 
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
-| id  | integer | not null  |
+| id  | integer  | not null, primary key  |
 | user_id  | integer  | not null |
 | property_id  | integer  | not null  |
 | uploaded_date  | date  | not null|
