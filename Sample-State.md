@@ -24,7 +24,7 @@
         refundType: null,
       }
     }
-    property: {
+    listing: {
       1: {
         id: 1,
         name: AppAcademyCampsite,
@@ -39,12 +39,26 @@
         photo_id: [1,2],
       }
     }
+    listing_review: {
+      1: {
+        id: 1,
+        listing_id: 10,
+        review_id: 5,
+      }
+    }
     reviews: {
       1: {
         id: 1,
         date: 5-15-2017,
         user_id: 100,
         description: "best campsite ever"
+      }
+    }
+     listing_photo: {
+      1: {
+        id: 1,
+        listing_id: 15,
+        review_id: 9
       }
     }
 
