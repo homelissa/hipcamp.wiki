@@ -7,8 +7,8 @@
 | email_address  | string  | not null, indexed, unique  |
 | password_digest  | string  | not null  |
 | session_token  | string  | not null, indexed, unique  |
-| first_name  | varchar(255)  | not null  |
-| last_name  | varchar(255)  | not null  |
+| first_name  | string  | not null  |
+| last_name  | string  | not null  |
 
 
 
@@ -17,18 +17,17 @@
 
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
-| check_in  | date | not null  |
-| check_out  | date  | not null |
+| check_in  | datetime | not null  |
+| check_out  | datetime  | not null |
 | property_id  | integer  | not null  |
 | user_id  | integer  | not null|
-| price_per_day  | decimal  | not null  |
-| price_per_stay  | decimal  | not null  |
+| price_per_day  | float  | not null  |
 | is_refund  | boolean | not null |
 | cancel_date  | date | not null  |
-| refund_type  | ?  | not null |
+| refund_type  | string  | not null |
 | timestamps  | datetime  | not null  |
 
-**property:**
+**listings:**
 
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
@@ -40,9 +39,7 @@
 | status  | string  | not null  |
 | activities | text | not null |
 | elevation  | float | not null  |
-| current_temperature  | float  | not null |
-| review_id  | integer  | not null  |
-| photo_id  | integer  | not null  |
+| num_guest  | integer  | not null |
 
 **reviews:**
 
@@ -61,5 +58,5 @@
 | user_id  | integer  | not null |
 | property_id  | integer  | not null  |
 | uploaded_date  | date  | not null|
-| description  | string  | not null|
+| description  | text  | not null|
 
