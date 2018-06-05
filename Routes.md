@@ -7,6 +7,7 @@
 * `/listings` - view all listings
 * `/listings/:listingId` - show a listing
 * `/listings/new` - create a listing
+* `/bookings` - returns user's bookings
 
 
 ## HTML Routes:
