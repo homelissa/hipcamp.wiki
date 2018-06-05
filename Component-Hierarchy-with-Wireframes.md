@@ -20,7 +20,7 @@
 * Components:
   * `SessionForm`
 
-[![Log_In.png](https://s33.postimg.cc/ld0de64db/Log_In.png)](https://postimg.cc/image/pm53gc7mj/)
+[![Log_In.png](https://s33.postimg.cc/itdxbs0sf/Log_In.png)](https://postimg.cc/image/m08gvel8b/)
 
 ## Search Result / Filtered Listings:
 * Components:
