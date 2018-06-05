@@ -13,30 +13,24 @@
     bookings: {
       1: {
         id: 1,
+        user_id: 10,
+        listing_id: 5,
         checkIn: 6-02-2018,
         checkOut: 6-20-2018,
-        propertyId: 5,
-        userId: 3,
         pricePerDay: 40,
-        pricePerStay: 720,
         isRefund: false,
-        cancelDate: 05-31-2018,
-        refundType: null,
+        cancelDate: 05-31-2018
       }
     }
     listing: {
       1: {
         id: 1,
+        user_id: 15,
         name: AppAcademyCampsite,
         description:"coding with smores",
-        user_id: 5
         address:"825 Battery Street, San Francisco, CA",
-        status:"Booked",
         activities: "Climbing, coding, cooking",
-        elevation: 50,
-        current_temperature: 90,
-        review_id: [],
-        photo_id: [1,2],
+        elevation: 50
       }
     }
     listing_review: {
@@ -49,8 +43,8 @@
     reviews: {
       1: {
         id: 1,
-        date: 5-15-2017,
         user_id: 100,
+        date: 5-15-2017,
         description: "best campsite ever"
       }
     }
@@ -58,7 +52,7 @@
       1: {
         id: 1,
         listing_id: 15,
-        review_id: 9
+        photo_id: 9
       }
     }
 
@@ -66,7 +60,6 @@
       1: {
         id: 1,
         user_id: 5,
-        property_id: 2,
         uploaded_date: 5-27-2017,
         description:"roasting marshmellows",
       }
