@@ -37,6 +37,8 @@
 | description  | text  | not null  |
 | address  | string  | not null  |
 | num_guest  | integer  | not null |
+| lat  | float  |  |
+| lng  | float  | |
 | activities | text | not null |
 | elevation  | float | not null  |
 
