@@ -18,14 +18,13 @@
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
+| user_id  | integer  | not null, indexed, foreign key|
+| listing_id  | integer  | not null, indexed, foreign key  |
 | check_in  | datetime | not null  |
 | check_out  | datetime  | not null |
-| property_id  | integer  | not null  |
-| user_id  | integer  | not null|
 | price_per_day  | float  | not null  |
 | is_refund  | boolean | not null |
 | cancel_date  | date | not null  |
-| refund_type  | string  | not null |
 | timestamps  | datetime  | not null  |
 
 **listings:**
@@ -33,14 +32,14 @@
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
+| user_id  | integer  | not null, indexed, foreign key|
 | name  | string  | not null |
-| description  | string  | not null  |
-| user_id  | integer  | not null|
+| description  | text  | not null  |
 | address  | string  | not null  |
-| status  | string  | not null  |
+| num_guest  | integer  | not null |
 | activities | text | not null |
 | elevation  | float | not null  |
-| num_guest  | integer  | not null |
+
 
 **reviews:**
 
