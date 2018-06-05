@@ -24,8 +24,9 @@
 ### Listings:
 * `GET /api/listings` - returns relevant listings
 * `GET /api/listings/:id` - returns a listing
-* `DELETE /api/listings/:id` - delete a listing
-* `PATCH /api/listings/:id` - update a listing
+* `POST /api/listings` - creates a listing
+* `DELETE /api/listings/:id` - remove a listing
+* `PATCH /api/listings/:id` - edit a listing
 
 ### Bookings:
 * `GET /api/bookings` - returns user's bookings
