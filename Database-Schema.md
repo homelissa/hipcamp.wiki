@@ -10,6 +10,10 @@
 | first_name  | string  | not null  |
 | last_name  | string  | not null  |
 
+* index on `email_address, unique: true`
+* index on `session_token, unique: true`
+
+
 **user_booking:**
 
 | column name  | data type | details |
@@ -18,6 +22,7 @@
 | user_id  | integer  | not null, indexed|
 | booking_id  | integer  | not null, indexed |
 
+* index on `user_id, booking_id`
 
 
 **bookings:**
@@ -32,6 +37,8 @@
 | num_guest  | integer  | not null |
 | timestamps  | datetime  | not null  |
 
+* index on `check_in, check_out`
+
 **booking_listing:**
 
 | column name  | data type | details |
@@ -40,6 +47,7 @@
 | booking_id  | integer  | not null, indexed|
 | listing_id  | integer  | not null, indexed |
 
+* index on `booking_id, listing_id`
 
 **user_listing:**
 
@@ -49,6 +57,7 @@
 | user_id  | integer  | not null, indexed|
 | listing_id  | integer  | not null, indexed |
 
+* index on `user_id, listing_id`
 
 **listings:**
 
@@ -74,6 +83,7 @@
 | listing_id  | integer  | not null, indexed|
 | review_id  | integer  | not null, indexed |
 
+* index on `listing_id, review_id`
 
 **user_reviews:**
 
@@ -83,6 +93,7 @@
 | user_id  | integer  | not null, indexed|
 | review_id  | integer  | not null, indexed |
 
+* index on `user_id, review_id`
 
 **reviews:**
 
@@ -100,6 +111,7 @@
 | listing_id  | integer  | not null, indexed|
 | photo_id  | integer  | not null, indexed |
 
+* index on `listing_id, photo_id`
 
 **user_photos:**
 
@@ -108,6 +120,8 @@
 | id  | integer  | not null, primary key  |
 | user_id  | integer  | not null, indexed|
 | photo_id  | integer  | not null, indexed |
+
+* index on `user_id, photo_id`
 
 **photos:**
 
