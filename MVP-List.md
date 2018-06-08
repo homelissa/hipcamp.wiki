@@ -7,14 +7,14 @@
 
 ### 2. Hosting on Heroku (6/07/2018)
 
-### 3. Search (6/09/2018, 2 days)
+### 3. Listings (6/11/2018, 2 days).
+* User can view the listing show page 
+* User can select a listing for more information
+* User can use the Google MAP API
+
+### 4. Search (6/09/2018, 2 days)
 * User can filter by location and availability
 * User can find listings with the Google Maps API 
-
-### 4. Listings (6/11/2018, 2 days).
-* User can select a listing for more information
-* User can see photos and reviews associated with the listing
-* User can directly book a listing
 
 ### 5. Reviews (6/13/2018, 1.5 days)
 * User can view reviews
