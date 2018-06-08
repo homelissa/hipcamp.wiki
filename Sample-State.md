@@ -34,26 +34,23 @@
         listing_id: 5,
       }
     }
-    user_listing: {
-      1: {
-        id: 1,
-        user_id: 10,
-        listing_id: 5,
-      }
-    }
+    
     listings: {
       1: {
         id: 1,
+        host_id: 5,
         name: AppAcademyCampsite,
         description:"coding with smores",
-        address:"825 Battery Street"
-        address2: 'San Francisco, CA 94134'
+        address:"825 Battery Street, San Francisco, CA"
+        daily_cost: 50
         max_guest: 5,
         lat: 37.7749,
         lng: 122.4194
         activities: "Climbing, coding, cooking",
         elevation: 50,
-        is_refund: false
+        check_in_after: "4:00",
+        check_in_before: "12:00",
+        icon_url: "www.google.com/campsite.image"
       }
     }
     listing_review: {
