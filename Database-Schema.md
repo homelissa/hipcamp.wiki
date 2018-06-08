@@ -49,31 +49,27 @@
 
 * index on `booking_id, listing_id`
 
-**user_listing:**
-
-| column name  | data type | details |
-| ------------- | ------------- | ------------- |
-| id  | integer  | not null, primary key  |
-| user_id  | integer  | not null, indexed|
-| listing_id  | integer  | not null, indexed |
-
-* index on `user_id, listing_id`
 
 **listings:**
 
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
+| host_id  | integer  | not null, indexed, foreign key  |
 | name  | string  | not null |
 | description  | text  | not null  |
 | address  | string  | not null  |
-| address2  | string  | not null  |
+| daily_cost  | integer  | not null  |
 | max_guest  | integer  | not null |
-| lat  | float  |  |
-| lng  | float  | |
+| lat  | float  | not null |
+| lng  | float  | not null|
 | activities | text | not null |
 | elevation  | float | not null  |
-| is_refund  | boolean | not null |
+| check_in_after  | string | not null |
+| check_out_before  | string | not null |
+| icon_url  | string | not null |
+
+* `host_id` references users 
 
 **listing_review:**
 
