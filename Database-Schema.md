@@ -63,7 +63,17 @@
 | max_guest  | integer  | not null |
 | lat  | float  | not null |
 | lng  | float  | not null|
-| activities | text | not null |
+| is_camping  | boolean  | not null  |
+| allow_pets | boolean  | not null |
+| is_wifi  | boolean  | not null  |
+| is_toilets | boolean  | not null |
+| is_showers  | boolean  | not null  |
+| is_biking | boolean  | not null |
+| is_fishing | boolean  | not null |
+| is_paddling | boolean  | not null |
+| is_horseback_riding | boolean  | not null |
+| is_surfing | boolean  | not null |
+| is_climbing | boolean  | not null |
 | elevation  | float | not null  |
 | check_in_after  | string | not null |
 | check_out_before  | string | not null |
