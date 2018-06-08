@@ -46,7 +46,17 @@
         max_guest: 5,
         lat: 37.7749,
         lng: 122.4194
-        activities: "Climbing, coding, cooking",
+        is_camping: true,
+        allow_pets: false,
+        is_wifi: true,
+        is_toilets: true,
+        is_showers: false,
+        is_biking: true,
+        is_fishing: false,
+        is_paddling: false,
+        is_horseback_riding: false,
+        is_surfing: true,
+        is_climbing: true
         elevation: 50,
         check_in_after: "4:00",
         check_in_before: "12:00",
