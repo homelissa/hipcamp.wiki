@@ -93,49 +93,27 @@
 * index on `listing_id, review_id`
 * `unique: true` on `listing_id`
 
-**user_reviews:**
-
-| column name  | data type | details |
-| ------------- | ------------- | ------------- |
-| id  | integer  | not null, primary key  |
-| user_id  | integer  | not null, indexed|
-| review_id  | integer  | not null, indexed |
-
-* index on `user_id, review_id`
 
 **reviews:**
 
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
+| user_id  | integer  | not null  |
 | date  | datetime  | not null |
 | description  | text  | not null|
 
-**listing_photo:**
+* `user_id` references `users `
+
+
+**listing_photos:**
 
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
 | listing_id  | integer  | not null, indexed|
-| photo_id  | integer  | not null, indexed |
+| img_url  | string  | not null |
+| order  | integer  | not null |
+* `listing_id` references `listing `
 
-* index on `listing_id, photo_id`
-
-**user_photos:**
-
-| column name  | data type | details |
-| ------------- | ------------- | ------------- |
-| id  | integer  | not null, primary key  |
-| user_id  | integer  | not null, indexed|
-| photo_id  | integer  | not null, indexed |
-
-* index on `user_id, photo_id`
-
-**photos:**
-
-| column name  | data type | details |
-| ------------- | ------------- | ------------- |
-| id  | integer  | not null, primary key  |
-| uploaded_date  | datetime  | not null|
-| description  | text  | not null|
 
