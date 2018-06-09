@@ -23,6 +23,7 @@
 | booking_id  | integer  | not null, indexed |
 
 * index on `user_id, booking_id`
+* `unique: true` on booking_id`
 
 
 **bookings:**
@@ -59,7 +60,7 @@
 | name  | string  | not null |
 | description  | text  | not null  |
 | address  | string  | not null  |
-| daily_cost  | integer  | not null  |
+| daily_cost  | float  | not null  |
 | max_guest  | integer  | not null |
 | lat  | float  | not null |
 | lng  | float  | not null|
@@ -90,6 +91,7 @@
 | review_id  | integer  | not null, indexed |
 
 * index on `listing_id, review_id`
+* `unique: true` on listing_id`
 
 **user_reviews:**
 
