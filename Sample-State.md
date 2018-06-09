@@ -6,15 +6,15 @@
       1: {
         id: 10,
         emailAddress: 'email@gmail.com',
-        first_name: 'Melissa',
-        last_name: 'Ho'
+        firstName: 'Melissa',
+        lastName: 'Ho'
       }
     },
-    user_booking: {
+    userBooking: {
       1: {
         id: 1,
-        user_id: 10,
-        booking_id: 5,
+        userId: 10,
+        bookingId: 5,
       }
     },
     bookings: {
@@ -24,87 +24,72 @@
         checkOut: 6-20-2018,
         totalPrice: 40,
         cancelDate: 05-31-2018,
-        num_guest: 5
+        numGuest: 5
       }
     },
-    booking_listing: {
+    bookingListing: {
       1: {
         id: 1,
-        booking_id: 10,
-        listing_id: 5,
+        bookingId: 10,
+        listingId: 5,
       }
     },
     
     listings: {
       1: {
         id: 1,
-        host_id: 5,
+        hostId: 5,
         name: AppAcademyCampsite,
         description:"coding with smores",
         address:"825 Battery Street, San Francisco, CA"
-        daily_cost: 50
-        max_guest: 5,
+        dailyCost: 50
+        maxGuest: 5,
         lat: 37.7749,
         lng: 122.4194
-        is_camping: true,
-        allow_pets: false,
-        is_wifi: true,
-        is_toilets: true,
-        is_showers: false,
-        is_biking: true,
-        is_fishing: false,
-        is_paddling: false,
-        is_horseback_riding: false,
-        is_surfing: true,
-        is_climbing: true
+        isCamping: true,
+        allowPets: false,
+        isWifi: true,
+        isToilets: true,
+        isShowers: false,
+        isBiking: true,
+        isFishing: false,
+        isPaddling: false,
+        isHorsebackRiding: false,
+        isSurfing: true,
+        isClimbing: true
         elevation: 50,
-        check_in_after: "4:00",
-        check_in_before: "12:00",
-        icon_url: "www.google.com/campsite.image"
+        checkInAfter: "4:00",
+        checkInBefore: "12:00",
+        iconUrl: "www.google.com/campsite.image"
       }
     },
     listing_review: {
       1: {
         id: 1,
-        listing_id: 10,
-        review_id: 5,
+        listingId: 10,
+        reviewId: 5,
       }
     },
-    user_review: {
-      1: {
-        id: 1,
-        user_id: 10,
-        review_id: 5,
-      }
-    },
+  
     reviews: {
       1: {
         id: 1,
+        userId: 5,
         date: 5-15-2017,
         description: "best campsite ever"
       }
     },
-     listing_photo: {
+
+     listingPhotos: {
       1: {
         id: 1,
-        listing_id: 15,
-        photo_id: 9
+        listingId: 15,
+        imgUrl: './images/camp.jpg'
+        order: 1
       }
     },
-    user_photos: {
-      1: {
-        id: 1,
-        user_id: 10,
-        photo_id: 5,
-      }
-    },
-    photos: {
-      1: {
-        id: 1,
-        uploaded_date: 5-27-2017,
-        description:"roasting marshmellows",
-      }
-    }
+    
+    
   },
 
   ui: {
