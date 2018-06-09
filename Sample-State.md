@@ -9,14 +9,14 @@
         first_name: 'Melissa',
         last_name: 'Ho'
       }
-    }
+    },
     user_booking: {
       1: {
         id: 1,
         user_id: 10,
         booking_id: 5,
       }
-    }
+    },
     bookings: {
       1: {
         id: 1,
@@ -26,14 +26,14 @@
         cancelDate: 05-31-2018,
         num_guest: 5
       }
-    }
+    },
     booking_listing: {
       1: {
         id: 1,
         booking_id: 10,
         listing_id: 5,
       }
-    }
+    },
     
     listings: {
       1: {
@@ -62,42 +62,42 @@
         check_in_before: "12:00",
         icon_url: "www.google.com/campsite.image"
       }
-    }
+    },
     listing_review: {
       1: {
         id: 1,
         listing_id: 10,
         review_id: 5,
       }
-    }
+    },
     user_review: {
       1: {
         id: 1,
         user_id: 10,
         review_id: 5,
       }
-    }
+    },
     reviews: {
       1: {
         id: 1,
         date: 5-15-2017,
         description: "best campsite ever"
       }
-    }
+    },
      listing_photo: {
       1: {
         id: 1,
         listing_id: 15,
         photo_id: 9
       }
-    }
+    },
     user_photos: {
       1: {
         id: 1,
         user_id: 10,
         photo_id: 5,
       }
-    }
+    },
     photos: {
       1: {
         id: 1,
@@ -105,12 +105,12 @@
         description:"roasting marshmellows",
       }
     }
-  }
+  },
 
   ui: {
     filters: {...},
     modal: 
-  }
+  },
 
   errors: {
     login: ["Invalid login credentials"]
