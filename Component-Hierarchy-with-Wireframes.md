@@ -64,6 +64,6 @@
   * `Reviews Index Container`
      * `Reviews Index`
         * `Reviews Index Item`
-     * State: `reviews[:id]`
+        * State: `reviews[:id]`
 
 [![Reviews.png](https://s33.postimg.cc/pnp6rw19r/Reviews.png)](https://postimg.cc/image/huyizwvaj/)
