@@ -58,3 +58,12 @@
 
 [![Bookings.png](https://s33.postimg.cc/adf62x173/Bookings.png)](https://postimg.cc/image/t5r16hxl7/)
 [![Booking_Successful.png](https://s33.postimg.cc/ibe6hy8wf/Booking_Successful.png)](https://postimg.cc/image/578m59guj/)
+
+## Reviews:
+* Components:
+  * `Reviews Index Container`
+     * `Reviews Index`
+        * `Reviews Index Item`
+     * State: `reviews[:id]`
+
+[![Reviews.png](https://s33.postimg.cc/pnp6rw19r/Reviews.png)](https://postimg.cc/image/huyizwvaj/)
