@@ -23,7 +23,7 @@
 | booking_id  | integer  | not null, indexed |
 
 * index on `user_id, booking_id`
-* `unique: true` on booking_id`
+* `unique: true` on `booking_id`
 
 
 **bookings:**
@@ -91,7 +91,7 @@
 | review_id  | integer  | not null, indexed |
 
 * index on `listing_id, review_id`
-* `unique: true` on listing_id`
+* `unique: true` on `listing_id`
 
 **user_reviews:**
 
