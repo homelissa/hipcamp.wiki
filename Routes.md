@@ -33,7 +33,10 @@
 * `PATCH /api/bookings/:id` - update a booking
 
 ### Reviews:
-* `POST /api/listings/:listing_id/reviews` - create a review for a listing
-* `DELETE /api/reviews/:id` - delete a review
+* `POST /api/review` - creates a review
+* `GET /api/reviews/:reviewId` - returns a review
+* `PATCH /api/reviews/:reviewId` - edit a review
+* `DELETE /api/reviews/:reviewId` - delete a review
+
 
 
