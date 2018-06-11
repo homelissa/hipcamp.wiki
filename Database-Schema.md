@@ -14,23 +14,14 @@
 * index on `session_token, unique: true`
 
 
-**user_booking:**
-
-| column name  | data type | details |
-| ------------- | ------------- | ------------- |
-| id  | integer  | not null, primary key  |
-| user_id  | integer  | not null, indexed|
-| booking_id  | integer  | not null, indexed |
-
-* index on `user_id, booking_id`
-* `unique: true` on `booking_id`
-
 
 **bookings:**
 
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
+| guest_id  | integer | not null |
+| listing_id  | integer  | not null |
 | check_in  | datetime | not null, indexed  |
 | check_out  | datetime  | not null, indexed |
 | total_price  | float  | not null  |
@@ -39,16 +30,6 @@
 | timestamps  | datetime  | not null  |
 
 * index on `check_in, check_out`
-
-**booking_listing:**
-
-| column name  | data type | details |
-| ------------- | ------------- | ------------- |
-| id  | integer  | not null, primary key  |
-| booking_id  | integer  | not null, indexed|
-| listing_id  | integer  | not null, indexed |
-
-* index on `booking_id, listing_id`
 
 
 **listings:**
@@ -82,30 +63,6 @@
 
 * `host_id` references users 
 
-**listing_review:**
-
-| column name  | data type | details |
-| ------------- | ------------- | ------------- |
-| id  | integer  | not null, primary key  |
-| listing_id  | integer  | not null, indexed|
-| review_id  | integer  | not null, indexed |
-
-* index on `listing_id, review_id`
-* `unique: true` on `listing_id`
-
-
-**reviews:**
-
-| column name  | data type | details |
-| ------------- | ------------- | ------------- |
-| id  | integer  | not null, primary key  |
-| user_id  | integer  | not null  |
-| date  | datetime  | not null |
-| description  | text  | not null|
-
-* `user_id` references `users `
-
-
 **listing_photos:**
 
 | column name  | data type | details |
@@ -114,6 +71,22 @@
 | listing_id  | integer  | not null, indexed|
 | img_url  | string  | not null |
 | order  | integer  | not null |
+* `listing_id` references `listing `
+
+
+
+
+**reviews:**
+
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key  |
+| author  | integer  | not null  |
+| listing_id  | integer  | not null  |
+| date  | datetime  | not null |
+| description  | text  | not null|
+
+* `author` references `users `
 * `listing_id` references `listing `
 
 
